@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "D'Vision",
+      "hasCanvas": false,
+      "bodyTextLen": 1054,
+      "bodyTextHash": "ea24dcd037214620b51099308e4833fb9fc0b325b942545cc5e4e30dc4aec190",
+      "bodyTextPrefix": "D'VISION AI TRAFFIC COUNTER SISTEM SIAP Trial 30:00 MASUK EVALUA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "D'Vision",
+      "hasCanvas": false,
+      "bodyTextLen": 1042,
+      "bodyTextHash": "3f9610530a86224cf67460bbeabaa4a563f2661a070aa9355ee4ea36d52f09db",
+      "bodyTextPrefix": "D'VISION AI TRAFFIC COUNTER Trial 30:00 MASUK EVALUASI AKURASI M",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

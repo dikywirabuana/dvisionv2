@@ -1,0 +1,1 @@
+import{r as e}from"./access-gate-B-5oD9Dp.js";var t=e;export{t as component};

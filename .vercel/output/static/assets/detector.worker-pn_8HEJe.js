@@ -1,0 +1,1 @@
+function e(e){return new Worker(`/assets/detector.worker-B91aeJZ3.js`,{name:e?.name})}export{e as default};
